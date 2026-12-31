@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="286" viewBox="0 0 920 286" role="img" aria-labelledby="heading description">
+  <title id="heading">A Novae Linux terminal</title>
+  <desc id="description">An illustrated Fastfetch session with KDE Plasma, the linux-novae kernel, fish and Kitty on x86_64.</desc>
+  <defs>
+    <linearGradient id="screen" x2="1" y2="1">
+      <stop stop-color="#161126"/><stop offset="1" stop-color="#0e0c18"/>
+    </linearGradient>
+    <linearGradient id="orbit" x2=".95" y2=".6">
+      <stop stop-color="#f8a6f6"/><stop offset=".46" stop-color="#bc88ff"/><stop offset="1" stop-color="#795afa"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#814fca" stop-opacity=".24"/><stop offset="1" stop-color="#814fca" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="typing"><rect id="command" x="260" y="46" width="130" height="34"/></clipPath>
+    <path id="star" d="M0 -12 Q1 0 12 0 Q1 1 0 12 Q-1 1 -12 0 Q-1 0 0 -12Z"/>
+  </defs>
+  <style>
+    text{font-family:"DejaVu Sans Mono",Consolas,monospace;font-size:21px;fill:#eeeafc}
+    .label{fill:#c9a7ff;font-weight:700}
+    .muted{fill:#aba0c7;font-size:15px}
+    .host{fill:#84e4cf;font-weight:700}
+    @media (prefers-reduced-motion:no-preference) {
+      #command{animation:type .94s steps(9,end) both}
+      #readout{animation:appear .24s 1.03s ease-out both}
+      #cursor{animation:move .94s steps(9,end) both,blink 1.05s steps(1,end) 1.05s 3}
+      #glint{animation:twinkle 2.9s 1.2s ease-in-out infinite alternate}
+    }
+    @keyframes move{from{transform:translateX(-120px)}to{transform:translateX(0)}}
+    @keyframes type{from{width:0}to{width:117px}}
+    @keyframes appear{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes twinkle{0%{opacity:.42}100%{opacity:1}}
+  </style>
+  <rect x="1" y="1" width="918" height="284" rx="17" fill="url(#screen)" stroke="#433459" stroke-width="2"/>
+  <path d="M2 40H918" stroke="#382d4a"/>
+  <g transform="translate(24 21)">
+    <circle r="5.6" fill="#ed87b5"/><circle cx="19" r="5.6" fill="#efb881"/><circle cx="38" r="5.6" fill="#8ad9ba"/>
+  </g>
+  <text x="460" y="26" text-anchor="middle" class="muted">kitty &#183; fish</text>
+  <text x="28" y="73" class="host">shervin@novae</text>
+  <text x="211" y="73" class="label">~</text>
+  <path d="M238 59l7 7-7 7" stroke="#c9a7ff" stroke-width="3" fill="none"/>
+  <text x="260" y="73" clip-path="url(#typing)">fastfetch</text>
+  <rect id="cursor" x="380" y="55" height="22" width="10" rx="1" fill="#c6a5ff"/>
+  <g id="readout">
+    <g transform="translate(148 176)">
+      <ellipse rx="146" ry="104" fill="url(#halo)"/>
+      <g transform="rotate(-25)" stroke="url(#orbit)" stroke-width="7" stroke-linecap="round" fill="none">
+        <path d="M-56 -12A57 57 0 0 1 56 -12M-52 23A57 57 0 0 0 52 23"/>
+        <path d="M-71 -11C-147 -8 -119 14 0 14S147 -8 71 -11"/>
+      </g>
+      <g fill="#e1beff" id="glint"><use href="#star" transform="translate(21 -64) scale(1.37)"/><use href="#star" transform="translate(-79 -32) scale(.73)"/><use href="#star" transform="translate(82 42) scale(.53)"/></g>
+    </g>
+    <g class="keys">
+      <text class="label" x="294" y="118">OS</text><text x="444" y="118">Novae Linux</text>
+      <text class="label" x="294" y="151">Kernel</text><text x="444" y="151">linux-novae</text>
+      <text class="label" x="294" y="184">Desktop</text><text x="444" y="184">KDE Plasma</text>
+      <text class="label" x="294" y="217">Theme</text><text x="444" y="217">NovaeDark</text>
+      <text class="label" x="294" y="250">Machine</text><text x="444" y="250">x86_64</text>
+    </g>
+    <g transform="translate(675 149)">
+      <rect width="43" height="40" fill="#49415b" rx="4"/>
+      <rect x="50" width="43" height="40" fill="#b44e87" rx="4"/>
+      <rect x="100" width="43" height="40" fill="#488e81" rx="4"/>
+      <rect x="150" width="43" height="40" fill="#b6794f" rx="4"/>
+      <rect y="47" width="43" height="40" fill="#9381f9" rx="4"/>
+      <rect x="50" y="47" width="43" height="40" fill="#d496ff" rx="4"/>
+      <rect x="100" y="47" width="43" height="40" fill="#88e8db" rx="4"/>
+      <rect x="150" y="47" width="43" height="40" fill="#efeafe" rx="4"/>
+    </g>
+  </g>
+</svg>
