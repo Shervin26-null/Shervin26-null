@@ -18,7 +18,7 @@
 ## [Novae Linux](https://github.com/Shervin26-null/Novae-Linux)
 
 [![ISO build status](https://github.com/Shervin26-null/Novae-Linux/actions/workflows/build-iso.yml/badge.svg?branch=main)](https://github.com/Shervin26-null/Novae-Linux/actions/workflows/build-iso.yml)
-[![Latest Novae release including pre-releases](https://img.shields.io/github/v/release/Shervin26-null/Novae-Linux?include_prereleases=true&label=release&labelColor=241b38&color=c5a4ff)](https://github.com/Shervin26-null/Novae-Linux/releases)
+[![Latest Novae release including pre-releases](https://img.shields.io/github/v/tag/Shervin26-null/Novae-Linux?label=release&labelColor=241b38&color=c5a4ff)](https://github.com/Shervin26-null/Novae-Linux/releases)
 [![Latest Novae Linux commit](https://img.shields.io/github/last-commit/Shervin26-null/Novae-Linux?label=last%20commit&labelColor=241b38&color=89dec9)](https://github.com/Shervin26-null/Novae-Linux/commits/main/)
 
 I develop Novae from my Android phone using Termux. When I push to `main`, GitHub Actions compiles the kernel and builds the bootable ISO.
